@@ -1,0 +1,12 @@
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+openai
+ragas
+pydantic>=2
+pandas
+pyyaml
+tqdm
+pdfplumber
+

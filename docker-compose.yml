@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  rag:
+    build: .
+    container_name: rag_ragas
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - EMBED_MODEL_NAME=sentence-transformers/all-MiniLM-L6-v2
+    volumes:
+      - ./data:/app/data
+    working_dir: /app
+    command: bash

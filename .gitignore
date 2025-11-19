@@ -1,0 +1,19 @@
+# Ambiente
+.env
+__pycache__/
+*.pyc
+
+# Dados
+# data/docs/*
+# data/qa_eval.csv
+# index.faiss
+# index.pkl
+
+# Docker
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
